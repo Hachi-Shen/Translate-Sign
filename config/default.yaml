@@ -1,0 +1,19 @@
+project:
+  name: translate-sign
+  seed: 42
+
+training:
+  epochs: 20
+  batch_size: 32
+  learning_rate: 0.001
+  num_workers: 4
+  device: auto
+
+paths:
+  data_dir: data/processed
+  checkpoint_dir: checkpoints
+  log_dir: logs
+
+model:
+  num_classes: 10
+  input_size: 224
